@@ -1,0 +1,10 @@
+## Welcome to the Sacre-Bleu wiki! 
+### Here are some useful notes:
+
+- [Facebook tokens & python](http://nodotcom.org/python-facebook-tutorial.html), publish_pages permission is neeeded as well, not mentioned on this page
+
+- [Virtualenv basic tips](http://docs.python-guide.org/en/latest/dev/virtualenvs/)
+
+- Tmux cheatsheats: [uno](https://gist.github.com/andreyvit/2921703) & [dos](https://gist.github.com/MohamedAlaa/2961058)
+
+- [Facebook-SDK](http://facebook-sdk.readthedocs.org/en/latest/index.html) api reference

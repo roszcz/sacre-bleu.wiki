@@ -8,3 +8,5 @@
 - Tmux cheatsheats: [uno](https://gist.github.com/andreyvit/2921703) & [dos](https://gist.github.com/MohamedAlaa/2961058)
 
 - [Facebook-SDK](http://facebook-sdk.readthedocs.org/en/latest/index.html) api reference
+
+- [Autoreload modules](http://stackoverflow.com/a/13961334/3781292) inside ipython

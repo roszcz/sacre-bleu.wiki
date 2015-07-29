@@ -9,6 +9,6 @@
 
 - [Facebook-SDK](http://facebook-sdk.readthedocs.org/en/latest/index.html) api reference
   - Add album: `api.put_object(parent_object='me', connection_name='albums', message='description', name='album name')` -- returns dict with album id
-  - Add photo to album: `???` mystery
+  - Add photo to album: `api.put_photo(image=img, album_path = id " "/photos")` works alright, but in `facebook.GraphAPI` instantiation You have to specify version (2.4 worked here)
 
 - [Autoreload modules](http://stackoverflow.com/a/13961334/3781292) inside ipython

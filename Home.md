@@ -1,4 +1,11 @@
 ## Welcome to the Sacre-Bleu wiki! 
+
+## TODO: 
+- [ ] [OpenCV and Python K-Means Color Clustering](http://www.pyimagesearch.com/2014/05/26/opencv-python-k-means-color-clustering/)
+- Youtube:
+  - [ ] ffmpeg ? HD ? 
+  - [ ] youtube API
+ 
 ### Here are some useful notes:
 
 - [Facebook tokens & python](http://nodotcom.org/python-facebook-tutorial.html), publish_pages permission is neeeded as well, not mentioned on this page

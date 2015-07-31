@@ -8,6 +8,18 @@
  
 ### Here are some useful notes:
 
+- To use matplotlib without running the x server (pi cli haxor style) do:
+    
+         import matplotlib as mpl
+         mpl.use('Agg')
+         import matplotlib.pyplot as plt
+
+         fig = plt.figure()
+         ax = fig.add_subplot(111)
+         ax.plot(range(10))
+         fig.savefig('temp.png')
+    
+
 - [Facebook tokens & python](http://nodotcom.org/python-facebook-tutorial.html), publish_pages permission is neeeded as well, not mentioned on this page
 
 - [Virtualenv basic tips](http://docs.python-guide.org/en/latest/dev/virtualenvs/)

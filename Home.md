@@ -4,6 +4,7 @@
 - [ ] [OpenCV and Python K-Means Color Clustering](http://www.pyimagesearch.com/2014/05/26/opencv-python-k-means-color-clustering/)
 - Youtube:
   - [ ] ffmpeg ? HD ? 
+    - [Install ffmpeg on RPI](http://www.jeffreythompson.org/blog/2014/11/13/installing-ffmpeg-for-raspberry-pi/)
   - [ ] youtube API
  
 ### Here are some useful notes:

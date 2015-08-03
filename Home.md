@@ -6,6 +6,7 @@
   - [ ] ffmpeg ? HD ? 
     - [Install ffmpeg on RPI](http://www.jeffreythompson.org/blog/2014/11/13/installing-ffmpeg-for-raspberry-pi/)
   - [ ] youtube API
+    - [How to youtube api](https://developers.google.com/youtube/v3/guides/uploading_a_video)
  
 ### Here are some useful notes:
 

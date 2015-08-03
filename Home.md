@@ -9,6 +9,9 @@
  
 ### Here are some useful notes:
 
+- [Basic ffmpeg usage](https://trac.ffmpeg.org/wiki/Create%20a%20video%20slideshow%20from%20images)
+- Use [scale filter](https://ffmpeg.org/ffmpeg-filters.html#scale) to change resolution.
+
 - To use matplotlib without running the x server (pi cli haxor style) do:
     
          import matplotlib as mpl

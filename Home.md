@@ -3,10 +3,12 @@
 ## TODO: 
 - [ ] [OpenCV and Python K-Means Color Clustering](http://www.pyimagesearch.com/2014/05/26/opencv-python-k-means-color-clustering/)
 - Youtube:
-  - [ ] ffmpeg ? HD ? 
+  - [x] ffmpeg ? HD ? 
     - [Install ffmpeg on RPI](http://www.jeffreythompson.org/blog/2014/11/13/installing-ffmpeg-for-raspberry-pi/)
-  - [ ] youtube API
+  - [x] youtube API
     - [How to youtube api](https://developers.google.com/youtube/v3/guides/uploading_a_video)
+
+            'python upload_video.py --file="out2.mpg" --title="pretty time lapse wow" --privacyStatus="unlisted" --noauth_local_webserveritle="pretty time lapse wow" --privacyStatus="unlisted" --no'
  
 ### Here are some useful notes:
 

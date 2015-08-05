@@ -8,7 +8,7 @@
   - [x] youtube API
     - [How to youtube api](https://developers.google.com/youtube/v3/guides/uploading_a_video)
 
-            'python upload_video.py --file="out2.mpg" --title="pretty time lapse wow" --privacyStatus="unlisted" --noauth_local_webserver'
+            python upload_video.py --file="out2.mpg" --title="pretty time lapse wow" --privacyStatus="unlisted" --noauth_local_webserver
  
 ### Here are some useful notes:
 

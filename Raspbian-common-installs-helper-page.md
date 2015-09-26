@@ -16,3 +16,4 @@
 7. `sudo apt-get install vim` 
 8. Clone sacrebleu to see if vim is working properly.
 9. Install tmux `sudo apt-get install tmux`
+    - `ln -s .dotfiles/tmux.conf .tmux.conf` 

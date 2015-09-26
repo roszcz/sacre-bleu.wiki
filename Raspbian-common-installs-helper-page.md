@@ -14,3 +14,5 @@
     * `deb-src http://archive.raspbian.org/raspbian wheezy main contrib non-free`
 
 7. `sudo apt-get install vim` 
+8. Clone sacrebleu to see if vim is working properly.
+9. Install tmux `sudo apt-get install tmux`

@@ -7,5 +7,10 @@
     * Run agent: `eval $(ssh-agent -s)`, 
     * add identity `ssh-add ~/.ssh/id_rsa`
 5. Clone dotfiles `git clone git@github.com:PanTomaszRoszczynialski/dotfiles.git .dotfiles`
+    * do `submodule init` and `submodule update` to clone all plugins
     * `ln -s .dotfiles/gitconfig .gitconfig` link gitconfig, then ignore
-6. `sudo apt-get install vim` 
+6. In `/etc/apt/sources.list` change to:
+    * `deb http://archive.raspbian.org/raspbian wheezy main contrib non-free`
+    * `deb-src http://archive.raspbian.org/raspbian wheezy main contrib non-free`
+
+7. `sudo apt-get install vim` 

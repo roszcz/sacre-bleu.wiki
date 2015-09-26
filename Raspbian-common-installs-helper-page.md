@@ -1,4 +1,11 @@
-### This is for 2015-05-05-raspbian-wheezy.img 
+### This is for 2015-05-05-raspbian-wheezy.img on Toshiba 16GB micro SD HC I 'shock proof' my ass
 
-1 Run `sudo raspi-config` as asked. Change password, expand file system to full SD card capacity. Reboot.
-2 Add new user: `sudo adduser yo`, make him super `sudo visudo`
+1. Run `sudo raspi-config` as asked. Change password, expand file system to full SD card capacity. Reboot.
+2. Add new user: `sudo adduser yo`, make him super `sudo visudo`. Login yo.
+3. `sudo apt-get update` `sudo apt-get upgrade`. Reboot.
+4. Create ssh-key `ssh-keygen -t rsa -b 4096 -C "roszcz@gmail.com"`. 
+    * Run agent: `eval $(ssh-agent -s)`, 
+    * add identity `ssh-add ~/.ssh/id_rsa`
+5. Clone dotfiles `git clone git@github.com:PanTomaszRoszczynialski/dotfiles.git .dotfiles`
+    * `ln -s .dotfiles/gitconfig .gitconfig` link gitconfig, then ignore
+6. `sudo apt-get install vim` 

@@ -21,7 +21,7 @@
 11. `sudo pip install -U numpy`, upgrade to 1.9.3. `sudo apt-get install python-scipy' - gets 0.1
     - `sudo apt-get install liblapack-dev gfortran` some scientific dependency
     - `sudo pip install -U scipy` - get 0.16 (about 2 hours)
-12. `sudo usermod -a -G video yo` (add yo to video group, or get __* failed to open vchiq instance__), Reboot ???
+12. `sudo usermod -a -G video yo` (add yo to video group, or get __* failed to open vchiq instance__), Reboot.
 
 ### OpenCV
 [pyimage search](http://www.pyimagesearch.com/2015/02/23/install-opencv-and-python-on-your-raspberry-pi-2-and-b/),

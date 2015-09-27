@@ -23,25 +23,6 @@
     - `sudo pip install -U scipy` - get 0.16 (about 2 hours)
 12. `sudo usermod -a -G video yo` (add yo to video group, or get __* failed to open vchiq instance__), Reboot.
 
-### OpenCV
-[pyimage search](http://www.pyimagesearch.com/2015/02/23/install-opencv-and-python-on-your-raspberry-pi-2-and-b/),
-[offical docs](http://docs.opencv.org/doc/tutorials/introduction/linux_install/linux_install.html)
+### [Install](https://github.com/PanTomaszRoszczynialski/Sacre-Bleu/wiki/OpenCV-install-guide) OpenCV
 
-1. `cd git`
-2. `git clone https://github.com/Itseez/opencv.git`
-3. `sudo apt-get install build-essential` (already installed)
-4. `sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev`
-5. `sudo apt-get install libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev libv4l-dev` [optional]
-6. `sudo apt-get install libatlas-base-dev`
-7. `git checkout 2.4.11`, `mkdir build && cd build`
-8. `cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D BUILD_NEW_PYTHON_SUPPORT=ON -D INSTALL_C_EXAMPLES=ON -D INSTALL_PYTHON_EXAMPLES=ON  -D BUILD_EXAMPLES=ON ..`
-9. `make` 3 hours
-    - `sudo make install`
-    - `sudo ldconfig`
-
-### Matplotlib
-1. clone matplotlib to git directory
-2. `sudo pip install -U setuptools` (requirements)
-3. `sudo apt-get build-dep python-matplotlib` (more dependencies)
-4. `sudo apt-get install python-matplotlib` this get 1.4.3
-5. `sudo pip install six` - another forgotten dependency...
+### Install [Matplotlib](https://github.com/PanTomaszRoszczynialski/Sacre-Bleu/wiki/Matplotlib-install-guide)

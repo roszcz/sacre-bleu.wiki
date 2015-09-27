@@ -37,3 +37,9 @@
 
 ### Youtube
 1. `pip install --upgrade google-api-python-client`
+
+### Timezone
+1. `sudo cp /etc/localtime /etc/localtime.bkp`
+2. `sudo rm /etc/localtime`
+3. `sudo ln -s /usr/share/zoneinfo/America/Chicago /etc/localtime`
+Reboot

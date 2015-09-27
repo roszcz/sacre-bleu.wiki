@@ -36,3 +36,10 @@
 7. `git checkout 2.4.11`, `mkdir build && cd build`
 8. `cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D BUILD_NEW_PYTHON_SUPPORT=ON -D INSTALL_C_EXAMPLES=ON -D INSTALL_PYTHON_EXAMPLES=ON  -D BUILD_EXAMPLES=ON ..`
 9. `make` 3 hours
+    - `sudo make install`
+    - `sudo ldconfig`
+
+### Matplotlib
+1. clone matplotlib to git directory
+2. `sudo pip install -U setuptools` (requirements)
+3. `sudo apt-get build-dep python-matplotlib` (more dependencies)

@@ -21,8 +21,15 @@
 11. `sudo pip install -U numpy`, upgrade to 1.9.3. `sudo apt-get install python-scipy' - gets 0.1
     - `sudo apt-get install liblapack-dev gfortran` some scientific dependency
     - `sudo pip install -U scipy` - get 0.16 (about 2 hours)
+12. `sudo usermod -a -G video yo` (add yo to video group, or get __* failed to open vchiq instance__), Reboot ???
 
 ### OpenCV
+[pyimage search](http://www.pyimagesearch.com/2015/02/23/install-opencv-and-python-on-your-raspberry-pi-2-and-b/),
+[offical docs](http://docs.opencv.org/doc/tutorials/introduction/linux_install/linux_install.html)
+
 1. `cd git`
 2. `git clone https://github.com/Itseez/opencv.git`
-    
+3. `sudo apt-get install build-essential` (already installed)
+4. `sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev`
+5. `sudo apt-get install libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev libv4l-dev` [optional]
+6. `sudo apt-get install libatlas-base-dev`

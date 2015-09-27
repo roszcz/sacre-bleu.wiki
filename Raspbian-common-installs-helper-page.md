@@ -17,4 +17,4 @@
 8. Clone sacrebleu to see if vim is working properly.
 9. Install tmux `sudo apt-get install tmux`
     - `ln -s .dotfiles/tmux.conf .tmux.conf` 
-10. `sudo apt-get install ipython python-pip`. `sudo pip install -U pip`.
+10. `sudo apt-get install ipython python-pip python-dev`. `sudo pip install -U pip`.

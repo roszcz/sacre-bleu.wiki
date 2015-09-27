@@ -26,3 +26,8 @@
 ### [Install](https://github.com/PanTomaszRoszczynialski/Sacre-Bleu/wiki/OpenCV-install-guide) OpenCV
 
 ### Install [Matplotlib](https://github.com/PanTomaszRoszczynialski/Sacre-Bleu/wiki/Matplotlib-install-guide)
+
+### Facebook sdk
+
+1. `git clone git@github.com:PanTomaszRoszczynialski/facebook-sdk.git`
+2. `sudo python setup.py install`

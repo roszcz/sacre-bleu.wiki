@@ -31,3 +31,9 @@
 
 1. `git clone git@github.com:PanTomaszRoszczynialski/facebook-sdk.git`
 2. `sudo python setup.py install`
+
+### Facebook tokens:
+1. Go to https://developers.facebook.com/tools/explorer/
+
+### Youtube
+1. `pip install --upgrade google-api-python-client`

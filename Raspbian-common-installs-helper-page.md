@@ -18,3 +18,11 @@
 9. Install tmux `sudo apt-get install tmux`
     - `ln -s .dotfiles/tmux.conf .tmux.conf` 
 10. `sudo apt-get install ipython python-pip python-dev`. `sudo pip install -U pip`.
+11. `sudo pip install -U numpy`, upgrade to 1.9.3. `sudo apt-get install python-scipy' - gets 0.1
+    - `sudo apt-get install liblapack-dev gfortran` some scientific dependency
+    - `sudo pip install -U scipy` - get 0.16 (about 2 hours)
+
+### OpenCV
+1. `cd git`
+2. `git clone https://github.com/Itseez/opencv.git`
+    

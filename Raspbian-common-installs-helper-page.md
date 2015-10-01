@@ -46,3 +46,11 @@ Reboot
 
 ### Crontab
 1. `sudo update-alternatives --config editor` : select vim as default editor
+ 23 # wifi diagnostics and statistics
+ 24 * * * * * /home/yo/.bashcripts/wifireconnect.sh >> /home/yo/.log/cronlog.log 2>&1
+ 25
+ 26 # sacrebleu take photos
+ 27 * 5-20 * * * cd /home/yo/Kody/python/sacrebleu && ./postphoto.py >> /home/yo/.log/cronlog.log 2>&1
+ 28
+ 29 # sacrebleu calculate, render and post
+ 30 * 5-20 * * * cd /home/yo/Kody/python/sacrebleu && ./dailycron.py >> /home/yo/.log/cronlog.log 2>&1

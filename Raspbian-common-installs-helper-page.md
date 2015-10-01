@@ -43,3 +43,6 @@
 2. `sudo rm /etc/localtime`
 3. `sudo ln -s /usr/share/zoneinfo/Europe/Warsaw /etc/localtime`
 Reboot
+
+### Crontab
+1. `sudo update-alternatives --config editor` : select vim as default editor

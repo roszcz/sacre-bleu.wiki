@@ -49,3 +49,6 @@ Reboot
 2. `* * * * * /home/yo/.bashcripts/wifireconnect.sh >> /home/yo/.log/cronlog.log 2>&1`
 3. `* 5-20 * * * cd /home/yo/Kody/python/sacrebleu && ./postphoto.py >> /home/yo/.log/cronlog.log 2>&1`
 4. `* 5-20 * * * cd /home/yo/Kody/python/sacrebleu && ./dailycron.py >> /home/yo/.log/cronlog.log 2>&1`
+
+### Other
+1. `sudo apt-get install ctags`

@@ -7,6 +7,7 @@
 4. `sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev`
 5. `sudo apt-get install libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev libv4l-dev` [optional]
 6. `sudo apt-get install libatlas-base-dev`
+6a. `sudo apt update && sudo apt install ffmpeg libav-tools x264 x265`
 7. `git checkout 2.4.11`, `mkdir build && cd build`
 
 8a. Ubuntu without ffmpeg 

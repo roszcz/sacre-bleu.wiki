@@ -17,6 +17,9 @@
 8. Rasbpian with ffmpeg
 
 `cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D BUILD_NEW_PYTHON_SUPPORT=ON -D INSTALL_C_EXAMPLES=ON -D INSTALL_PYTHON_EXAMPLES=ON  -D BUILD_EXAMPLES=ON ..`
+
 9. `make` 3 hours
-    - `sudo make install`
-    - `sudo ldconfig`
+
+10. `sudo make install`
+
+11. `sudo ldconfig`

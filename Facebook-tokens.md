@@ -30,6 +30,11 @@ https://graph.facebook.com/oauth/access_token?
   grant_type=fb_exchange_token&
   fb_exchange_token={EXISTING_ACCESS_TOKEN}
 
+https://graph.facebook.com/oauth/access_token?
+  client_id=891405050896506&
+  client_secret=3e792f146960c26fad60a7d80a1c8a54&
+  grant_type=fb_exchange_token&
+  fb_exchange_token=EAAMqumlo4HoBAFyHZANXt5hULADnt0eexAZAa6aaRVDvh7ZBKgCx0lN5FuFM4r9qOgO0vwrAhEJPSRVkd9TnqjsYcfaC5UvxqwBZBzlqd0nzoU4n59IylTTUwCtD4klX2olef93CaMFydOp9cZALTvJCiJoYPlTl0hLjUTyLSFMCpf1yYzt44z8W62NMFXCp4BxZAgbXw0ZCQZDZD
 You should see access_token={...}&expires={...}. This new access_token is the long-lived token we will use in our Python script.
 long-lived token will also expire eventually, be prepared to perform this Step 3 again before that happens! If you do not want to deal with that just save the page_access_token computed in Step 4 - and you can use it forever, as according to Facebook's documentation a page access token obtained from long-lived user token will not have any expiry time.
 
